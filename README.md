@@ -40,7 +40,7 @@ Then visit <http://localhost:8000>.
 
 - Edit page content and links in `index.html`.
 - Edit colors, typography, layout, and responsive breakpoints in `style1.css`.
-- The page currently loads its logo, photographs, project images, and web fonts from external URLs. Those assets therefore depend on the source hosts remaining available. To make the site fully self-contained, download assets you have permission to use, place them in an `assets/` directory, and update the corresponding URLs.
+- The page currently loads its logo, photographs, project images, and web fonts from external URLs.
 
 ## Notes
 
