@@ -36,8 +36,6 @@ Then visit <http://localhost:8000>.
 5. Select the `main` branch and the `/ (root)` folder, then save.
 6. GitHub Pages will publish the site and show its URL in the Pages settings.
 
-The homepage entry point is `index.html`, so it is ready for a root-level GitHub Pages deployment.
-
 ## Customization
 
 - Edit page content and links in `index.html`.
@@ -48,4 +46,3 @@ The homepage entry point is `index.html`, so it is ready for a root-level GitHub
 
 - This is a static front-end project; it does not include a backend, database, or form-processing service.
 - Donation and volunteer actions link to the external services already specified in the page.
-- Review all organization details, contact information, external links, and image usage rights before publishing.
